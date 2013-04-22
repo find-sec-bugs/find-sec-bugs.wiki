@@ -1,5 +1,5 @@
 Doing an analysis once is nice. But, seeing evolution and appearance of new defects is even better!!
-This tutorial will focus on the integration of Jenkins CI with its FindBugs plugin.
+This tutorial will focus on the integration of [Jenkins-CI](http://jenkins-ci.org/) with [its FindBugs plugin](https://wiki.jenkins-ci.org/display/JENKINS/FindBugs+Plugin).
 
 Prerequisite : The project you are analyzing must be structure with maven configuration files and has [FindBugs configured](Maven-configuration) in its root _pom.xml_.
 
@@ -11,12 +11,11 @@ Download [Jenkins](http://jenkins-ci.org/) and [configure a maven Job](https://w
 
 `Manage Jenkins > Manage Plugins > Available`
 
-Select "FindBugs Plug-in" and restart Jenkins
-
+Select "FindBugs Plug-in"
 
 ## 3. Extra configuration for your newly created Job
 
-**Build section** : Change the goals to something similar to `clean install findbugs:findbugs`. `findbugs:findbugs` needs to be after the compilation process.
+**Build** : Change the goals to something similar to `clean install findbugs:findbugs`. `findbugs:findbugs` needs to be after the compilation process.
 
 **Build Settings** : Check _"Publish FindBugs analysis results"_
 
