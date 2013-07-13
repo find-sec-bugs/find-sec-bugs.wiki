@@ -1,5 +1,3 @@
-**!! Note :** This tutorial will work once the plugin is release on central repository. Stay tune.
-
 ## 1. POM configuration
 
 The first step is to configure the [FindBugs Maven Plugin](http://mojo.codehaus.org/findbugs-maven-plugin/) in your root _pom.xml_.
