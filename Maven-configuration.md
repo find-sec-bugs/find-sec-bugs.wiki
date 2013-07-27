@@ -64,7 +64,7 @@ It is possible to consult the results in multiple ways.
 
     mvn findbugs:gui
 
-**Generating an HTML report**
+**Generating a HTML report**
 
     mvn site
 
