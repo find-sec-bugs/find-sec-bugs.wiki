@@ -13,7 +13,7 @@ Findbugs is package with a standalone gui interface.
 
 ## 3. Adding plugin
 
-Import the latest plugin jar Find-Security-Bugs.
+Import the latest plugin jar of [Find-Security-Bugs](http://search.maven.org/#search%7Cga%7C1%7Cg%3A%22com.h3xstream.findsecbugs%22).
 > Edit > Preferences > Plugins
 
 ## 4. Redo Analysis
