@@ -16,7 +16,7 @@ The first step is to configure the [FindBugs Maven Plugin](http://mojo.codehaus.
                 <version>2.5.2</version>
                 <configuration>
                     <effort>Max</effort>
-                    <threshold>High</threshold>
+                    <threshold>Low</threshold>
                     <failOnError>true</failOnError>
                     <includeFilterFile>${session.executionRootDirectory}/findbugs-security-include.xml</includeFilterFile>
                     <excludeFilterFile>${session.executionRootDirectory}/findbugs-security-exclude.xml</excludeFilterFile>
@@ -24,7 +24,7 @@ The first step is to configure the [FindBugs Maven Plugin](http://mojo.codehaus.
                         <plugin>
                             <groupId>com.h3xstream.findsecbugs</groupId>
                             <artifactId>find-sec-bugs</artifactId>
-                            <version>1.1</version>
+                            <version>1.1.0</version>
                         </plugin>
                     </plugins>
                 </configuration>
@@ -36,7 +36,7 @@ The first step is to configure the [FindBugs Maven Plugin](http://mojo.codehaus.
 
 `<plugins>` : Specify "Find Security Bugs" by its artifact id.
 
-**/findbugs-security-includes.xml**
+**/findbugs-security-include.xml**
 
     <FindBugsFilter>
         <Match>
@@ -44,7 +44,7 @@ The first step is to configure the [FindBugs Maven Plugin](http://mojo.codehaus.
         </Match>
     </FindBugsFilter>
 
-**/findbugs-security-excludes.xml**
+**/findbugs-security-exclude.xml**
 
     <FindBugsFilter>
     </FindBugsFilter>
