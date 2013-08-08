@@ -64,10 +64,9 @@ It is possible to consult the results in multiple ways.
 
     mvn findbugs:gui
 
-**Generating a HTML report**
+**XML report**
 
-    mvn site
-
+A XML report is generated at `target/findbugsXml.xml`.
 
 ***
 
