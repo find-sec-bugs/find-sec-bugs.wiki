@@ -23,7 +23,7 @@ The first step is to configure the [FindBugs Maven Plugin](http://mojo.codehaus.
                     <plugins>
                         <plugin>
                             <groupId>com.h3xstream.findsecbugs</groupId>
-                            <artifactId>find-sec-bugs</artifactId>
+                            <artifactId>plugin</artifactId>
                             <version>1.1.0</version>
                         </plugin>
                     </plugins>
