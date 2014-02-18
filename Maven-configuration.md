@@ -54,7 +54,7 @@ The first step is to configure the [FindBugs Maven Plugin](http://mojo.codehaus.
     mvn compile
     mvn findbugs:findbugs
 
-Keep in minds the goal `findbugs:findbugs` requires the compiled code to be present in _/target/classes_. (Make sure your jsp are precompile for example)
+Keep in mind the goal `findbugs:findbugs` requires the compiled code to be present in _/target/classes_. (Make sure your jsp are pre-compiled for example)
 
 ## 3. Analyzing the result
 
@@ -66,7 +66,7 @@ It is possible to consult the results in multiple ways.
 
 **XML report**
 
-A XML report is generated at `target/findbugsXml.xml`. This file format is red by [Jenkins](Jenkins-integration) for example.
+A XML report is generated at `target/findbugsXml.xml`. This file format is read by [Jenkins](Jenkins-integration), for example.
 
 ***
 
