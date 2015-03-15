@@ -14,7 +14,7 @@ The recommended configuration to use **Find Security Bugs** is to limit the scan
 
 ![Configuration FindBugs 1](http://imageshack.us/a/img594/9894/03config1.png)
 
-You can add the [Find Security Bugs plugin](https://github.com/h3xstream/find-sec-bugs/downloads) in the section **Plugins and misc. settings**.
+You can add the [Find Security Bugs plugin](http://search.maven.org/#search|gav|1|g:%22com.h3xstream.findsecbugs%22 AND a:%22findsecbugs-plugin%22) in the section **Plugins and misc. settings**.
 
 ![Configuration FindBugs 2](http://imageshack.us/a/img145/2288/04config2.png)
 
