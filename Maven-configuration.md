@@ -13,7 +13,7 @@ The first step is to configure the [FindBugs Maven Plugin](http://mojo.codehaus.
             <plugin>
                 <groupId>org.codehaus.mojo</groupId>
                 <artifactId>findbugs-maven-plugin</artifactId>
-                <version>2.5.2</version>
+                <version>3.0.1</version>
                 <configuration>
                     <effort>Max</effort>
                     <threshold>Low</threshold>
@@ -24,7 +24,7 @@ The first step is to configure the [FindBugs Maven Plugin](http://mojo.codehaus.
                         <plugin>
                             <groupId>com.h3xstream.findsecbugs</groupId>
                             <artifactId>findsecbugs-plugin</artifactId>
-                            <version>1.2.0</version>
+                            <version>1.4.0</version>
                         </plugin>
                     </plugins>
                 </configuration>
