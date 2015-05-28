@@ -1,7 +1,7 @@
 Doing an analysis once is nice. But, seeing evolution and appearance of new defects is even better!!
 This tutorial will focus on the integration of [Jenkins-CI](http://jenkins-ci.org/) with [its FindBugs plugin](https://wiki.jenkins-ci.org/display/JENKINS/FindBugs+Plugin).
 
-Prerequisite : The project you are analyzing must be structure with maven configuration files and has [FindBugs configured](Maven-configuration) in its root _pom.xml_.
+Prerequisite : The project you are analyzing must be structured with maven configuration files and has [FindBugs configured](Maven-configuration) in its root _pom.xml_.
 
 ## 1. Get Jenkins
 
