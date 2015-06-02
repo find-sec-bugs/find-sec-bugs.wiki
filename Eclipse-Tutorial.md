@@ -10,7 +10,7 @@ Once the installation is complete, you need to restart Eclipse.
 
 # 2. Configuration
 
-The recommended configuration to use **Find Security Bugs** is to limit the scan to **Security** only bug detectors. Go to Eclipse -> Preferences (Mac) or Window -> Preferences.
+The recommended configuration to use **Find Security Bugs** is to limit the scan to **Security** only bug detectors. Go to Eclipse -> Preferences (Mac) or Window -> Preferences (Windows). Then go to Java -> FindBugs.
 
 ![Configuration FindBugs 1](http://imageshack.us/a/img594/9894/03config1.png)
 
