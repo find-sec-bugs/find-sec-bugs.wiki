@@ -1,3 +1,8 @@
+
+This tutorial is deprecated. You should refer to the [Maven-configuration](Maven-configuration) tutorial which the recommended way of using the FindBugs Maven plugin.
+
+----------------------------------
+
 This tutorial is a quick overview of the potential of the plugin to support code review. The only prerequisite is having a compiled maven project(s). It doesn't require _pom.xml_ modification.
 
 ## 1. Scan
