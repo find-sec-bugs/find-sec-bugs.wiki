@@ -1,5 +1,5 @@
 
-This tutorial is deprecated. You should refer to the [Maven-configuration](Maven-configuration) tutorial which the recommended way of using the FindBugs Maven plugin.
+This tutorial is deprecated. You should refer to the [Maven-configuration](Maven-configuration) tutorial which is the recommended way of using the FindBugs Maven plugin.
 
 ----------------------------------
 
