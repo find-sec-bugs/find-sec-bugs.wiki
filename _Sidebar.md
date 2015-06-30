@@ -1,5 +1,5 @@
 
-## [:arrow_backward: Back to website](http://h3xstream.github.io/find-sec-bugs/tutorials.htm)
+## [:arrow_backward: Back to website](http://h3xstream.github.io/find-sec-bugs/)
 
 # :books: IDE Tutorials
 
