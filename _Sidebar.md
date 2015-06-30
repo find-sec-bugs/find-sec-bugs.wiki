@@ -13,7 +13,7 @@
  + [[Jenkins Tutorial]]
  + [[Sonar Qube Tutorial]]
 
-# :wrench: Developpers corner
+# :wrench: Developpers
 
  + Project structure
  + Compiling yourself the latest master branch
