@@ -2,11 +2,15 @@ Welcome to the find-sec-bugs wiki!
 
 # IDE Tutorials
 
+_Use FindBugs along with your favorite power tool._
+
  + [[Eclipse Tutorial]]
  + [[IntelliJ Tutorial]]
  + [[NetBeans Tutorial]]
 
 # Continuous integration
+
+_Scanning once is good. Scanning weekly is better._
 
  + [[Maven configuration]]
  + [[Jenkins Tutorial]]
