@@ -1,4 +1,3 @@
-
 # IDE Tutorials
 
  + [[Eclipse Tutorial]]
@@ -11,9 +10,7 @@
  + [[Jenkins Tutorial]]
  + [[Sonar Qube Tutorial]]
 
-# Developper corner
-
-_Contributing to FindSecurityBugs_
+# Developpers corner
 
  + Project structure
  + Compiling yourself the latest master branch
