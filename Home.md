@@ -12,7 +12,7 @@ Welcome to the find-sec-bugs wiki!
  + [[Jenkins Tutorial]]
  + [[Sonar Qube Tutorial]]
 
-# Developper corner
+# Developpers corner
 
 _Contributing to FindSecurityBugs_
 
