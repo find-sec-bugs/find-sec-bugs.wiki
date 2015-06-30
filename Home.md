@@ -1,6 +1,6 @@
 Welcome to the find-sec-bugs wiki!
 
-# IDE Tutorials
+# :books: IDE Tutorials
 
 _Use FindBugs along with your favorite power tool._
 
@@ -8,7 +8,7 @@ _Use FindBugs along with your favorite power tool._
  + [[IntelliJ Tutorial]]
  + [[NetBeans Tutorial]]
 
-# Continuous integration
+# :repeat: Continuous integration
 
 _Scanning once is good. Scanning weekly is better._
 
@@ -16,7 +16,7 @@ _Scanning once is good. Scanning weekly is better._
  + [[Jenkins Tutorial]]
  + [[Sonar Qube Tutorial]]
 
-# Developpers corner
+# :wrench: Developpers corner
 
 _Contributing to FindSecurityBugs_
 
