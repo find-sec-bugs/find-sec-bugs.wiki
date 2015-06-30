@@ -1,4 +1,4 @@
-Welcome to the find-sec-bugs wiki!
+Welcome to the find-sec-bugs wiki! The place where you will find tutorial and Find Security Bugs internals documentation.
 
 # :books: IDE Tutorials
 
