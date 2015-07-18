@@ -20,8 +20,8 @@ _Scanning once is good. Scanning weekly is better._
 
 _Contributing to FindSecurityBugs_
 
- + Project structure
- + Compiling yourself the latest master branch
+ + [[Project Structure]]
+ + [[Compiling]] yourself the latest master branch
  + Advanced topics
    + Writing a detector
    + Writing a test cases
