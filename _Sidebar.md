@@ -15,5 +15,5 @@
 
 # :wrench: Developpers
 
- + Project structure
- + Compiling yourself the latest master branch
+ + [[Project structure]]
+ + [[Compiling]]
