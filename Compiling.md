@@ -16,7 +16,9 @@ This is probably the only special consideration. You must always run `clean` wit
 
 The release to Maven repository is done without the Maven release plugin.
 
+
 `mvn versions:set -DnewVersion=1.2.3` (No snapshot)
+
 `mvn clean source:jar javadoc:jar package gpg:sign deploy`
 
 Then trigger the release on OSS Sonatype.
