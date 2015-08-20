@@ -24,7 +24,7 @@ The first step is to configure the [FindBugs Maven Plugin](http://mojo.codehaus.
                         <plugin>
                             <groupId>com.h3xstream.findsecbugs</groupId>
                             <artifactId>findsecbugs-plugin</artifactId>
-                            <version>LATEST</version> <!-- The version will always include the new update -->
+                            <version>LATEST</version> <!-- Auto-update to the latest stable -->
                         </plugin>
                     </plugins>
                 </configuration>
