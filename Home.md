@@ -7,6 +7,7 @@ _Use FindBugs along with your favorite power tool._
  + [[Eclipse Tutorial]]
  + [[IntelliJ Tutorial]]
  + [[NetBeans Tutorial]]
+ + [[CLI-Tutorial]]
 
 # :repeat: Continuous integration
 
