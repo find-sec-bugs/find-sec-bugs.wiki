@@ -1,8 +1,12 @@
 ## Download
 
-Get from the latest release the package including the tool.
+Get from the [latest release](https://github.com/h3xstream/find-sec-bugs/releases/download/untagged-4971e24edc3189e9480b/findsecbugs-cli.zip) the package including the tool.
 
-https://github.com/h3xstream/find-sec-bugs/releases
+The content should look like this:
+```
+> ls
+findsecbugs-cli-1.4.4.jar  findsecbugs.sh  findsecbugs.bat
+```
 
 ## Simple example of usage
 
