@@ -6,6 +6,7 @@
  + [[Eclipse Tutorial]]
  + [[IntelliJ Tutorial]]
  + [[NetBeans Tutorial]]
+ + [[CLI-Tutorial]]
 
 # :repeat: Continuous integration
 
