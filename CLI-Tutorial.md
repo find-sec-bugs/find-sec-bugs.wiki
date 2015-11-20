@@ -4,6 +4,8 @@ Get from the [latest release](https://github.com/h3xstream/find-sec-bugs/release
 
 The content should look like this:
 ```
+> unzip findsecbugs-cli.zip
+> cd findsecbugs-cli
 > ls
 findsecbugs-cli-1.4.4.jar  findsecbugs.sh  findsecbugs.bat
 ```
