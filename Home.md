@@ -17,7 +17,7 @@ _Scanning once is good. Scanning weekly is better._
  + [[Jenkins Tutorial]]
  + [[Sonar Qube Tutorial]]
 
-# :wrench: Developpers corner
+# :wrench: Developers corner
 
 _Contributing to FindSecurityBugs_
 
