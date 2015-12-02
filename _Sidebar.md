@@ -14,7 +14,7 @@
  + [[Jenkins Tutorial]]
  + [[Sonar Qube Tutorial]]
 
-# :wrench: Developpers
+# :wrench: Developers
 
  + [[Project structure]]
  + [[Compiling]]
