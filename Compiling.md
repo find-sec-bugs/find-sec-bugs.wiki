@@ -1,5 +1,10 @@
 This page will detail the compilation and packaging process.
 
+# Requirements
+
+ - Maven 3
+ - Java 8 or higher
+
 # Packaging
 
 `mvn clean install`
