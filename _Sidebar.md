@@ -11,6 +11,7 @@
 # :repeat: Continuous integration
 
  + [[Maven configuration]]
+ + [[Gradle configuration]]
  + [[Jenkins Tutorial]]
  + [[Sonar Qube Tutorial]]
 
