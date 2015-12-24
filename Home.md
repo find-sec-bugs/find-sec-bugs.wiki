@@ -14,6 +14,7 @@ _Use FindBugs along with your favorite power tool._
 _Scanning once is good. Scanning weekly is better._
 
  + [[Maven configuration]]
+ + [[Gradle configuration]]
  + [[Jenkins Tutorial]]
  + [[Sonar Qube Tutorial]]
 
