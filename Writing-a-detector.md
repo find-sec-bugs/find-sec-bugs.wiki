@@ -10,7 +10,7 @@ FindSecurityBugs is project that support mostly Test Driven Development. Their a
 First create a simple class that illustrate the weakness you are trying to illustrate:
 `find-sec-bugs/plugin/src/test/java/testcode`
 
-The code sample doesn't need to be a working application. Write the minimum to trigger your rule.
+The code sample doesn't need to be a working application. Write the minimum code to trigger your rule.
 
 For example, this class is create to illustrate deserialization of XML done with `XMLDecoder`:
 ```java
