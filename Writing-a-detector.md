@@ -1,3 +1,9 @@
+# Outline
+
+1. [Everything start with a test](#everything-start-with-a-test)
+2. [Configuration and description](#configuration-and-description)
+3. [Detecting the vulnerability](#detecting-the-vulnerability)
+
 # Everything start with a test
 
 FindSecurityBugs is project that support mostly Test Driven Development. Their are few reason why testing is crucial to the project.
