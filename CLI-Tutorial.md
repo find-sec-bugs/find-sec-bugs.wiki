@@ -13,7 +13,7 @@ findsecbugs-cli-1.4.4.jar  findsecbugs.sh  findsecbugs.bat
 ## Simple example of usage
 
 ```
-> findsecbugs -high C:\Java\jenkins\WEB-INF\lib\remoting-2.53.jar
+> findsecbugs.bat -high C:\Java\jenkins\WEB-INF\lib\remoting-2.53.jar
   ______ _           _    _____             ____
  |  ____(_)         | |  / ____|           |  _ \
  | |__   _ _ __   __| | | (___   ___  ___  | |_) |_   _  __ _ ___
@@ -23,17 +23,40 @@ findsecbugs-cli-1.4.4.jar  findsecbugs.sh  findsecbugs.bat
                                                          __/ |
            - Security Analysis for Java Applications -  |___/
 
-H X CIPINT: The cipher does not provide data integrity  At HandshakeCiphers.java:[line 111]
-H X CIPINT: The cipher does not provide data integrity  At HandshakeCiphers.java:[line 113]
-H X CIPINT: The cipher does not provide data integrity  At ChannelCiphers.java:[line 89]
-H X CIPINT: The cipher does not provide data integrity  At ChannelCiphers.java:[line 91]
-H X SECOBDES: Object deserialization is used in hudson.remoting.Capability.hudson.remoting.Capability.read(InputStream)  At Capability.java:[line 139]
-H X SECOBDES: Object deserialization is used in hudson.remoting.Command.hudson.remoting.Command.readFrom(Channel, ObjectInputStream)  At Command.java:[line 92]
-H X SECOBDES: Object deserialization is used in hudson.remoting.UserRequest.hudson.remoting.UserRequest.deserialize(Channel, byte[], ClassLoader)  At UserRequest.java:[line 184]
-H X SECOBDES: Object deserialization is used in hudson.remoting.RemoteInputStream.hudson.remoting.RemoteInputStream.readObject(ObjectInputStream)  At RemoteInputStream.java:[line 179]
-H X SECOBDES: Object deserialization is used in hudson.remoting.ClassLoaderHolder.hudson.remoting.ClassLoaderHolder.readObject(ObjectInputStream)  At ClassLoaderHolder.java:[line 35]
-H X CIPINT: The cipher does not provide data integrity  At Launcher.java:[line 289]
-H X SECPTI: File(...) reads a file whose location might be specified by user input  At CmdLineParser.java:[line 552]
+H S CIPINT: The cipher does not provide data integrity  At HandshakeCiphers.java:[line 111]
+H S CIPINT: The cipher does not provide data integrity  At HandshakeCiphers.java:[line 113]
+H S CIPINT: The cipher does not provide data integrity  At ChannelCiphers.java:[line 89]
+H S CIPINT: The cipher does not provide data integrity  At ChannelCiphers.java:[line 91]
+H S SECOBDES: Object deserialization is used in hudson.remoting.Capability.read(InputStream)  At Capability.java:[line 139]
+H S SECOBDES: Object deserialization is used in hudson.remoting.Command.readFrom(Channel, ObjectInputStream)  At Command.java:[line 92]
+H S SECOBDES: Object deserialization is used in hudson.remoting.UserRequest.deserialize(Channel, byte[], ClassLoader)  At UserRequest.java:[line 184]
+H S SECOBDES: Object deserialization is used in hudson.remoting.RemoteInputStream.readObject(ObjectInputStream)  At RemoteInputStream.java:[line 179]
+H S SECOBDES: Object deserialization is used in hudson.remoting.ClassLoaderHolder.readObject(ObjectInputStream)  At ClassLoaderHolder.java:[line 35]
+H S CIPINT: The cipher does not provide data integrity  At Launcher.java:[line 289]
+H S SECPTI: File(...) reads a file whose location might be specified by user input  At CmdLineParser.java:[line 552]
+```
+
+
+## HTML report
+
+The following command will redirect all the result in a HTML report.
+
+```
+> findsecbugs.bat -progress -html -output report.htm C:\Java\jenkins\WEB-INF\lib\remoting-2.53.jar
+  ______ _           _    _____             ____
+ |  ____(_)         | |  / ____|           |  _ \
+ | |__   _ _ __   __| | | (___   ___  ___  | |_) |_   _  __ _ ___
+ |  __| | | '_ \ / _` |  \___ \ / _ \/ __| |  _ <| | | |/ _` / __|
+ | |    | | | | | (_| |  ____) |  __/ (__  | |_) | |_| | (_| \__ \
+ |_|    |_|_| |_|\__,_| |_____/ \___|\___| |____/ \__,_|\__, |___/
+                                                         __/ |
+           - Security Analysis for Java Applications -  |___/
+
+Scanning archives (1 / 1)
+2 analysis passes to perform
+Pass 1: Analyzing classes (1010 / 1010) - 100% complete
+Pass 2: Analyzing classes (349 / 349) - 100% complete
+Done with analysis
 ```
 
 # Additional arguments
