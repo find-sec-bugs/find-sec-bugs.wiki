@@ -26,5 +26,5 @@ _Contributing to FindSecurityBugs_
  + [[Compiling]]
  + Advanced topics
    + [[Writing a detector]]
-   + Injection detection
- + [Contributing](https://help.github.com/articles/using-pull-requests/)
+   + [[Injection detection]]
+ + [Contributing (pull request with GitHub)](https://help.github.com/articles/using-pull-requests/)
