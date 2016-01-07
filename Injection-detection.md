@@ -1,8 +1,6 @@
 Make sure you read first the basic introduction : [[Writing a detector]].
 
-# Anatomy of a "injection-based" detector
-
-## Files
+## Anatomy of an "injection-based" detector
 
 The detector must extends `ConfiguredBasicInjectionDetector` and load sinks from the constructor.
 
