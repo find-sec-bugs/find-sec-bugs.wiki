@@ -179,3 +179,10 @@ public class XmlDecoderDetector extends OpcodeStackDetector {
 }
 ```
 
+# Additional references
+
+Here are additional articles about more advanced detectors that were implemented in Find Security Bugs.
+
+ - [Taint analysis added to FindBugs | YSofters](http://www.ysofters.com/2015/08/31/taint-analysis-added-to-findbugs/) by David Formanek
+ - [Detection of hard-coded passwords improved | YSofters](http://www.ysofters.com/2015/08/06/detection-of-hard-coded-passwords-improved/) by David Formanek
+ - [Extending FindBugs to detect hard-coded passwords | YSofters](http://www.ysofters.com/2015/07/01/extending-findbugs-to-detect-hard-coded-passwords/) by David Formanek
