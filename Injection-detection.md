@@ -78,6 +78,6 @@ public void query(String type, long iteration, String query) {
 
 # Additional references
 
-Here are additional articles about more advanced detectors that were implemented in Find Security Bugs.
+Here are additional articles related to the taint analysis in Find Security Bugs.
 
  - [Taint analysis added to FindBugs | YSofters](http://www.ysofters.com/2015/08/31/taint-analysis-added-to-findbugs/) by David Formanek
