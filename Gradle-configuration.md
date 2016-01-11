@@ -1,13 +1,8 @@
-
 ## Android Gradle configuration
 
-A demo of gradle usage is available in the demos repository:
+You can get the code used in the tutorial at this URL: https://github.com/find-sec-bugs/find-sec-bugs-demos/tree/master/android-insecure-bank-v2
 
-https://github.com/find-sec-bugs/find-sec-bugs-demos/tree/master/android-insecure-bank-v2
-
-This tutorial has been made with this specific mobile application. 
-
-## Java project Gradle configuration
+This tutorial has been made with this specific mobile application. But, you can do the same with Java project.
 
 ## 1. Prerequisite: application source code
 
