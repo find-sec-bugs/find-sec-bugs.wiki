@@ -36,7 +36,7 @@ task findSecurityBugs(type: FindBugs) {
 
     findbugs {
         toolVersion = "3.0.1"
-        sourceSets = [android.sourceSets]
+        sourceSets = [android.sourceSets] // [sourceSets.main] for Java project
         ignoreFailures = true
         reportsDir = file("$project.buildDir/findbugsReports")
         effort = "max"
