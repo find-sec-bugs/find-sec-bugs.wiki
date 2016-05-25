@@ -11,10 +11,6 @@ There are some chance that the FindBugs plugin have already includes FindSecurit
 
 By default, the profile is defined to `Sonar way`. Select one of the two security profiles `FindBugs Security Audit` or `FindBugs Security Minimal`.
 
-## Maven configuration
-
-In order to push your analysis result, the command `mvn sonar:sonar` is used. The `pom.xml` file needs to include FindSecurityBugs as describe [here](Maven-configuration).
-
 # Usage
 
 The issues found by FindSecurityBugs will presented in the same as Sonar rules.
