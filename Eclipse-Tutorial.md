@@ -1,4 +1,4 @@
-Don't hesitate to correct grammar mistakes or unclear section.
+Don't hesitate to correct grammar mistakes or unclear section. Specially those broken images lol
 
 # 1. Installation of FindBugs plugin
 
