@@ -14,6 +14,7 @@
  + [[Gradle configuration]]
  + [[Jenkins Tutorial]]
  + [[Sonar Qube Tutorial]]
+ + [[Custom signatures]]
 
 # :wrench: Developers
 
