@@ -86,3 +86,12 @@ Sonar-FindBugs is built to support two JSP compilers : Jasper (Jetty, Tomcat and
 #### Solution
 
 Verify that you are using Jetty JSPC. If it is not the case, [open an issue describing the precompiler you are using](https://github.com/SonarQubeCommunity/sonar-findbugs/issues).
+
+### :warning: SonarQube: [...] FindBugs requires their precompiled form
+
+```
+[INFO] Execute Findbugs 3.0.1...
+[WARNING] JSP files were found in the current project but FindBugs requires their precompiled form. For more information on how to configure JSP precompilation : https://github.com/find-sec-bugs/find-sec-bugs/wiki/JSP-precompilation
+```
+
+If you are here, you have probably open the link from the error message. Simply add the Maven configuration mentioned at the beginning of this page.
