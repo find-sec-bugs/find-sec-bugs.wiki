@@ -14,7 +14,11 @@
  + [[Gradle configuration]]
  + [[Jenkins Tutorial]]
  + [[Sonar Qube Tutorial]]
+
+# :shipit: Misc configurations
+
  + [[Custom signatures]]
+ + [[JSP precompilation]]
 
 # :wrench: Developers
 
