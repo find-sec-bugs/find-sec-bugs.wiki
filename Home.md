@@ -18,6 +18,11 @@ _Scanning once is good. Scanning weekly is better._
  + [[Jenkins Tutorial]]
  + [[Sonar Qube Tutorial]]
 
+# :shipit: Misc configurations
+
+ + [[Custom signatures]]
+ + [[JSP precompilation]]
+
 # :wrench: Developers corner
 
 _Contributing to FindSecurityBugs_
