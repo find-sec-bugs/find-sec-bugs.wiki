@@ -46,7 +46,7 @@ The main suggestion is to use JSPC plugin from Maven. It use the Jasper compiler
 
 ## Potential errors
 
-### Jetty JSPC : Page directive: invalid value for import
+### :warning: Jetty JSPC : Page directive: invalid value for import
 
 ```
 java.lang.IllegalArgumentException: Page directive: invalid value for import
@@ -73,7 +73,7 @@ java.lang.IllegalArgumentException: Page directive: invalid value for import
 Remove `;` from import such as `<%@page import="org.owasp.webgoat.lessons.GoatHillsFinancial.GoatHillsFinancial;"%>`
 
 
-### SonarQube: Class could not be match to its original source file
+### :warning: SonarQube: Class could not be match to its original source file
 
 ```
 [WARNING] The class 'compiled.jsp.WEB_002dINF.pages.widgets.hints_jsp' could not be match to its original source file. It might be a dynamically generated class.
