@@ -1,6 +1,6 @@
 JSP files cannot be directly analyzed by FindBugs. On the other hand, FindBugs can analyzed their compiled form and report their mapping to JSP files.
 
-# Maven configuration
+## Maven configuration
 
 The main suggestion is to use JSPC plugin from Maven. It use the Jasper compiler (used by Tomcat and Jetty web container).
 
