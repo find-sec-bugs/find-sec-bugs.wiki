@@ -1,6 +1,6 @@
 ## Download
 
-Get from the [latest release](https://github.com/h3xstream/find-sec-bugs/releases/download/version-1.4.4/findsecbugs-cli.zip) the package including the tool.
+Get from the [latest release](https://github.com/h3xstream/find-sec-bugs/releases/download/version-1.4.6/findsecbugs-cli.zip) the package including the tool.
 
 The content should look like this:
 ```
