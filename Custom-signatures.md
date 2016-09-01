@@ -5,7 +5,7 @@ We are trying to find API like in the following example where there is an API th
 **Example**
 ```java
 public void findUser(String parameterInput) {
-    SqlUtil.execQuery("select * from UserEntity t where id = " + parameterInput);
+    SqlUtil.execQuery("select * from UserEntity where id = " + parameterInput);
 }
 ```
 
