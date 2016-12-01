@@ -11,7 +11,7 @@ _Use FindBugs along with your favorite power tool._
 
 # :repeat: Continuous integration
 
-_Scanning once is good. Scanning weekly is better._
+_Scanning once is good. Scanning daily is better._
 
  + [[Maven configuration]]
  + [[Gradle configuration]]
