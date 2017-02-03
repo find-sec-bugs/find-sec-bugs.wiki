@@ -4,33 +4,35 @@ The first step is to configure the [FindBugs Maven Plugin](http://mojo.codehaus.
 
 **/pom.xml**
 
-    [...]
-    <build>
-        <plugins>
-            
-            [...]
-            <!-- FindBugs Static Analysis -->
-            <plugin>
-                <groupId>org.codehaus.mojo</groupId>
-                <artifactId>findbugs-maven-plugin</artifactId>
-                <version>3.0.1</version>
-                <configuration>
-                    <effort>Max</effort>
-                    <threshold>Low</threshold>
-                    <failOnError>true</failOnError>
-                    <includeFilterFile>${session.executionRootDirectory}/findbugs-security-include.xml</includeFilterFile>
-                    <excludeFilterFile>${session.executionRootDirectory}/findbugs-security-exclude.xml</excludeFilterFile>
-                    <plugins>
-                        <plugin>
-                            <groupId>com.h3xstream.findsecbugs</groupId>
-                            <artifactId>findsecbugs-plugin</artifactId>
-                            <version>LATEST</version> <!-- Auto-update to the latest stable -->
-                        </plugin>
-                    </plugins>
-                </configuration>
-            </plugin>
-        </plugins>
-    </build>
+```xml
+[...]
+<build>
+    <plugins>
+        
+        [...]
+        <!-- FindBugs Static Analysis -->
+        <plugin>
+            <groupId>org.codehaus.mojo</groupId>
+            <artifactId>findbugs-maven-plugin</artifactId>
+            <version>3.0.1</version>
+            <configuration>
+                <effort>Max</effort>
+                <threshold>Low</threshold>
+                <failOnError>true</failOnError>
+                <includeFilterFile>${session.executionRootDirectory}/findbugs-security-include.xml</includeFilterFile>
+                <excludeFilterFile>${session.executionRootDirectory}/findbugs-security-exclude.xml</excludeFilterFile>
+                <plugins>
+                    <plugin>
+                        <groupId>com.h3xstream.findsecbugs</groupId>
+                        <artifactId>findsecbugs-plugin</artifactId>
+                        <version>LATEST</version> <!-- Auto-update to the latest stable -->
+                    </plugin>
+                </plugins>
+            </configuration>
+        </plugin>
+    </plugins>
+</build>
+```
 
 `<includeFilterFile>` : Specify the filter file limiting the research to security category only. (Disabling the detectors bundle with FindBugs not related to security).
 
@@ -38,21 +40,27 @@ The first step is to configure the [FindBugs Maven Plugin](http://mojo.codehaus.
 
 **/findbugs-security-include.xml**
 
-    <FindBugsFilter>
-        <Match>
-            <Bug category="SECURITY"/>
-        </Match>
-    </FindBugsFilter>
+```xml
+<FindBugsFilter>
+    <Match>
+        <Bug category="SECURITY"/>
+    </Match>
+</FindBugsFilter>
+```
 
 **/findbugs-security-exclude.xml**
 
-    <FindBugsFilter>
-    </FindBugsFilter>
+```xml
+<FindBugsFilter>
+</FindBugsFilter>
+```
 
 ## 2. Doing a scan
 
-    mvn compile
-    mvn findbugs:findbugs
+```
+mvn compile
+mvn findbugs:findbugs
+```
 
 Keep in mind the goal `findbugs:findbugs` requires the compiled code to be present in _/target/classes_. (Make sure your jsp are pre-compiled for example)
 
