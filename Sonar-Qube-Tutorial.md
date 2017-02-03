@@ -5,7 +5,7 @@
 
 There are some chance that the FindBugs plugin have already includes FindSecurityBugs rules. Make sure you are using the latest version.
 
-![Update FindBugs](http://i63.photobucket.com/albums/h130/h3xstream/sonar_findbugs_plugin_zpstp6tenqj.png)
+![Update FindBugs](https://raw.githubusercontent.com/wiki/find-sec-bugs/find-sec-bugs/images/sonar/01_findbugs_install.png)
 
 ## Use a FindBugs profile
 
@@ -21,12 +21,12 @@ The issues found by FindSecurityBugs will presented in the same as Sonar rules.
 
 ## Browse to the issues
 
-![Dashboard](http://i63.photobucket.com/albums/h130/h3xstream/sonar_dashboard_zpsayhenvh0.png)
+![Dashboard](https://raw.githubusercontent.com/wiki/find-sec-bugs/find-sec-bugs/images/sonar/02_browse.png)
 
-![Detail Issue](http://i63.photobucket.com/albums/h130/h3xstream/sonar_detail_issue_zps5wjqemny.png)
+![Detail Issue](https://raw.githubusercontent.com/wiki/find-sec-bugs/find-sec-bugs/images/sonar/03_vulnerability_detail.png)
 
 ## Creating custom profile
 
 If you are building a custom profiles, you can find all the security rules by selecting the repository *Find Security Bugs*.
 
-![rules](http://i63.photobucket.com/albums/h130/h3xstream/sonar_rules_zpswqz0zchu.png)
+![rules](https://raw.githubusercontent.com/wiki/find-sec-bugs/find-sec-bugs/images/sonar/04_custom_profile.png)
