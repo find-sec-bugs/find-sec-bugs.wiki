@@ -24,4 +24,4 @@ This example worked in NetBeans IDE 8.0.2.
 1. Click Add and OK the way out and "Apply" 
 1. Restart NetBeans and the Security will now be in that list of FindBugs plugins 
 
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Netbeans_pluging_configuration.png/1024px-Netbeans_pluging_configuration.png)
+![](https://raw.githubusercontent.com/wiki/find-sec-bugs/find-sec-bugs/images/netbeans/add_fsb_plugin.png)
