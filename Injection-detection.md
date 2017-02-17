@@ -69,7 +69,7 @@ public void query(String type, long iteration, String query) {
    example/ExampleApi.query(Ljava/lang/String;JLjava/lang/String;):0,3
    ```
    
- 4. Selecting the `iteration`
+ 4. Selecting the `iteration` parameter
    
    ```
    example/ExampleApi.query(Ljava/lang/String;JLjava/lang/String;):1,2
