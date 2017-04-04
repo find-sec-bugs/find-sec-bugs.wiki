@@ -74,7 +74,14 @@ public void query(String type, long iteration, String query) {
    ```
    example/ExampleApi.query(Ljava/lang/String;JLjava/lang/String;):1,2
    ```
-   
+
+# Generator
+
+If you are doing your first contribution or simply want to save some time, their is a generator available.
+https://find-sec-bugs.github.io/signature-helper/
+
+It will suggest parameter that are string to be injectable. Make sure you keep only the methods that you want to target.
+
 
 # Additional references
 
