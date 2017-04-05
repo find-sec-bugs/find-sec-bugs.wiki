@@ -147,7 +147,10 @@ General options:
     -version                                 print version, check for updates and exit, without running analysis
 ```
 
+
 ## More information
 
 To get more information, visit FindBugs official documentation.
 http://findbugs.sourceforge.net/manual/running.html
+
+Using Find Security Bugs on a large number of jars: http://blog.h3xstream.com/2016/01/deserialization-vulnerability.html
