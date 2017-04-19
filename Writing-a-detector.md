@@ -99,43 +99,8 @@ You need to create the appropriate description in the `messages.xml`. You can le
     This is possible because XMLDecoder supports arbitrary method invocation. This capability is intended to call setter methods,
     but in practice, any method can be called.
 </p>
-<p>
-    <b>Malicious XML example:</b>
-</p>
-<pre>
-&lt;?xml version="1.0" encoding="UTF-8" ?&gt;
-&lt;java version="1.4.0" class="java.beans.XMLDecoder"&gt;
-  &lt;object class="java.io.PrintWriter"&gt;
-    &lt;string>/tmp/Hacked.txt&lt;/string&gt;
-    &lt;void method="println"&gt;
-      &lt;string>Hello World!&lt;/string&gt;
-    &lt;/void&gt;
-    &lt;void method="close"/&gt;
-  &lt;/object&gt;
-&lt;/java&gt;
-</pre>
-<p>
-The XML code above will cause the creation of a file with the content "Hello World!".
-</p>
-<p>
-    <b>Vulnerable Code:</b></br/>
-    <pre>XMLDecoder d = new XMLDecoder(in);
-try {
-    Object result = d.readObject();
-}
-[...]</pre>
-</p>
-<p>
-<b>Solution:</b></br/>
-The solution is to avoid using XMLDecoder to parse content from an untrusted source.
-</p>
-<br/>
-<p>
-<b>References</b><br/>
-<a href="http://blog.diniscruz.com/2013/08/using-xmldecoder-to-execute-server-side.html">Dinis Cruz Blog: Using XMLDecoder to execute server-side Java Code on an Restlet application</a><br/>
-<a href="https://securityblog.redhat.com/2014/01/23/java-deserialization-flaws-part-2-xml-deserialization/">RedHat blog : Java deserialization flaws: Part 2, XML deserialization</a><br/>
-<a href="http://cwe.mitre.org/data/definitions/20.html">CWE-20: Improper Input Validation</a>
-</p>
+[...]
+
             ]]>
         </Details>
     </BugPattern>
