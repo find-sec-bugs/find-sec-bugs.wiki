@@ -57,10 +57,12 @@ task findSecurityBugs(type: FindBugs) {
 3. Create a new task:
    * Configure project: name and source code management
 
-[![Source code](http://i1194.photobucket.com/albums/aa368/myzzy_13/Screen%20Shot%202016-01-11%20at%2010.53.07%20AM_zpsserykeeu.png)](http://i1194.photobucket.com/albums/aa368/myzzy_13/Screen%20Shot%202016-01-11%20at%2010.53.07%20AM_zpsserykeeu.png)
+![FindSecBugs jenkins: Gradle Task configuration Pt 1](https://raw.githubusercontent.com/wiki/find-sec-bugs/find-sec-bugs/images/gradle_jenkins/gradle1.png)
+
    * Create the gradle task in order to build the project and make a FindSecurityBugs analysis:
 
-[![Gradle task](http://i1194.photobucket.com/albums/aa368/myzzy_13/Screen%20Shot%202016-01-08%20at%203.17.44%20PM_zpsdgulydso.png)](http://i1194.photobucket.com/albums/aa368/myzzy_13/Screen%20Shot%202016-01-08%20at%203.17.44%20PM_zpsdgulydso.png)
+![FindSecBugs jenkins: Gradle Task configuration Pt 2](https://raw.githubusercontent.com/wiki/find-sec-bugs/find-sec-bugs/images/gradle_jenkins/gradle2.png)
+
 4. Consult the FindSecurityBugs results:
 
-[![Findbugs results](http://i1194.photobucket.com/albums/aa368/myzzy_13/Screen%20Shot%202016-01-08%20at%203.23.36%20PM_zps2lzdtaj7.png)](http://i1194.photobucket.com/albums/aa368/myzzy_13/Screen%20Shot%202016-01-08%20at%203.23.36%20PM_zps2lzdtaj7.png)
+![FindSecBugs jenkins: Results](https://raw.githubusercontent.com/wiki/find-sec-bugs/find-sec-bugs/images/gradle_jenkins/gradle3.png)
