@@ -14,15 +14,6 @@ findsecbugs-cli-1.4.4.jar  findsecbugs.sh  findsecbugs.bat
 
 ```
 > findsecbugs.bat -high C:\Java\jenkins\WEB-INF\lib\remoting-2.53.jar
-  ______ _           _    _____             ____
- |  ____(_)         | |  / ____|           |  _ \
- | |__   _ _ __   __| | | (___   ___  ___  | |_) |_   _  __ _ ___
- |  __| | | '_ \ / _` |  \___ \ / _ \/ __| |  _ <| | | |/ _` / __|
- | |    | | | | | (_| |  ____) |  __/ (__  | |_) | |_| | (_| \__ \
- |_|    |_|_| |_|\__,_| |_____/ \___|\___| |____/ \__,_|\__, |___/
-                                                         __/ |
-           - Security Analysis for Java Applications -  |___/
-
 H S CIPINT: The cipher does not provide data integrity  At HandshakeCiphers.java:[line 111]
 H S CIPINT: The cipher does not provide data integrity  At HandshakeCiphers.java:[line 113]
 H S CIPINT: The cipher does not provide data integrity  At ChannelCiphers.java:[line 89]
@@ -43,15 +34,6 @@ The following command will redirect all the result in a HTML report.
 
 ```
 > findsecbugs.bat -progress -html -output report.htm C:\Java\jenkins\WEB-INF\lib\remoting-2.53.jar
-  ______ _           _    _____             ____
- |  ____(_)         | |  / ____|           |  _ \
- | |__   _ _ __   __| | | (___   ___  ___  | |_) |_   _  __ _ ___
- |  __| | | '_ \ / _` |  \___ \ / _ \/ __| |  _ <| | | |/ _` / __|
- | |    | | | | | (_| |  ____) |  __/ (__  | |_) | |_| | (_| \__ \
- |_|    |_|_| |_|\__,_| |_____/ \___|\___| |____/ \__,_|\__, |___/
-                                                         __/ |
-           - Security Analysis for Java Applications -  |___/
-
 Scanning archives (1 / 1)
 2 analysis passes to perform
 Pass 1: Analyzing classes (1010 / 1010) - 100% complete
@@ -65,14 +47,6 @@ To see the available option use the argument `-help`.
 
 ```
 > findsecbugs
-  ______ _           _    _____             ____
- |  ____(_)         | |  / ____|           |  _ \
- | |__   _ _ __   __| | | (___   ___  ___  | |_) |_   _  __ _ ___
- |  __| | | '_ \ / _` |  \___ \ / _ \/ __| |  _ <| | | |/ _` / __|
- | |    | | | | | (_| |  ____) |  __/ (__  | |_) | |_| | (_| \__ \
- |_|    |_|_| |_|\__,_| |_____/ \___|\___| |____/ \__,_|\__, |___/
-                                                         __/ |
-           - Security Analysis for Java Applications -  |___/
 
 No files to be analyzed
 Usage: findbugs [general options] -textui [command line options...] [jar/zip/class files, directories...]
