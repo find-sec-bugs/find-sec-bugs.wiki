@@ -18,19 +18,23 @@ The easiest fix is to escape the data. This will fix the bug, and should remove 
 
 Here is an example (from [the HttpParameterPollution detector's test](https://github.com/find-sec-bugs/find-sec-bugs/blob/e72c9a2fde79526be4cd0fa91f65e67b47d93940/plugin/src/test/java/testcode/HttpParameterPollution.java#L13)):
 
-    public void doGet(HttpServletRequest request, HttpServletResponse response) throws IOException {
-        String item = request.getParameter("item"); // "item" is considered Tainted here
-          
-        HttpGet httpget2 = new HttpGet("http://host.com?param=" + item); //BAD, "HttpGet" is a "sink"
-    }
+```java
+public void doGet(HttpServletRequest request, HttpServletResponse response) throws IOException {
+    String item = request.getParameter("item"); // "item" is considered Tainted here
+      
+    HttpGet httpget2 = new HttpGet("http://host.com?param=" + item); //BAD, "HttpGet" is a "sink"
+}
+```
 
 You can fix it using `URLEncoder`:
 
-    public void doGet(HttpServletRequest request, HttpServletResponse response) throws IOException {
-        String item = request.getParameter("item"); // "item" is considered Tainted here
-          
-        HttpGet httpget2 = new HttpGet("http://host.com?param=" + URLEncoder.encode(item)); //OK
-    }
+```java
+public void doGet(HttpServletRequest request, HttpServletResponse response) throws IOException {
+    String item = request.getParameter("item"); // "item" is considered Tainted here
+      
+    HttpGet httpget2 = new HttpGet("http://host.com?param=" + URLEncoder.encode(item)); //OK
+}
+```
 
 ## How "injection-based" detectors are configured
 
@@ -42,7 +46,9 @@ All detectors share this config, from the files in [`src/main/resources/taint-co
 
 For example, query string parameters are marked tainted with a line in "`java-ee.txt`":
 
-    javax/servlet/ServletRequest.getParameter(Ljava/lang/String;)Ljava/lang/String;:TAINTED
+```
+javax/servlet/ServletRequest.getParameter(Ljava/lang/String;)Ljava/lang/String;:TAINTED
+```
 
 ### Sinks which must not receive tainted input:
 
@@ -57,7 +63,9 @@ The sanitization functions known to the system are configured in the files in [`
 
 Each function is marked as adding or removing one or more "Tags" to the value. For example, [here is `URLEncoder.encode` in "`other.txt`"](https://github.com/find-sec-bugs/find-sec-bugs/blob/master/plugin/src/main/resources/safe-encoders/other.txt#L1):
 
-    java/net/URLEncoder.encode(Ljava/lang/String;)Ljava/lang/String;:0|+URL_ENCODED,+XSS_SAFE
+```
+java/net/URLEncoder.encode(Ljava/lang/String;)Ljava/lang/String;:0|+URL_ENCODED,+XSS_SAFE
+```
 
 Each injection-based detector has a list of which Tags it requires to be added to tainted input before it is safe to use in a sink function. For example, the `HttpParameterPollutionDetector` requires the `URL_ENCODED` or `HTTP_POLLUTION_SAFE` tag, as you can see [in its source code](https://github.com/find-sec-bugs/find-sec-bugs/blob/98c23b6a6c6f29dc5c05ff205c7032151df76b47/plugin/src/main/java/com/h3xstream/findsecbugs/injection/http/HttpParameterPollutionDetector.java#L34).
 
