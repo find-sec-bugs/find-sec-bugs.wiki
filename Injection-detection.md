@@ -6,9 +6,11 @@ The "injection-based" detectors work by "[taint analysis](https://en.wikipedia.o
 
 2. Any code which uses "tainted" input is considered to produce "tainted" output (except "safe encoders", see point 4 below), and the taint analysis follows this flow through the code.
 
-3. The system has a configurable list of "sinks" which should not be allowed to receive any tainted data. This includes things like SQL commands or O/S `exec` commands. (The theory is that if an attacker has a route to pass tainted data to a critical command like `exec`, that they can use that to do bad things to you.)
+3. Value coming from unknown API (call to external method or read from field) are considered "unknown". It will trigger in most case the same behavior as tainted value except that the priority will be lower (medium instead of high). Vulnerability is likely to be exploitable but we are not 100% sure.
 
-4. The system has a configurable list of "safe encoder" functions which it considers to produce untainted output when given tainted input. This includes things like `UrlEncoder.encode()` and other escape mechanisms. This is only an approximation: the taint analysis framework cannot easily check that you are using the escaping mechanism correctly.
+4. The system has a configurable list of "sinks" which should not be allowed to receive any tainted data. This includes things like SQL queries or O/S commands (ie: `Runtime.exec(..)`). The theory is that if an attacker has a route to pass tainted data to a critical command like `exec`, that they can use that to do bad things to you.
+
+5. The system has a configurable list of "safe encoder" functions which it considers to produce safe output when given tainted input. This includes things like `UrlEncoder.encode()` and other escape mechanisms. This is only an approximation: the taint analysis framework cannot easily check that you are using the escaping mechanism correctly.
 
 ## How to fix warnings from "injection-based" detector
 
