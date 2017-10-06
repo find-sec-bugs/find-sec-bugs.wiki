@@ -4,7 +4,7 @@ The "injection-based" detectors work by "[taint analysis](https://en.wikipedia.o
 
 1. The system has a configurable list of inputs which it considers to produce "tainted" data. In this context, tainted means that it is untrusted, that an attacker might be able to control or influence the value. Tainted inputs include things like query-string parameters to web applications.
 
-2. Any code which uses "tainted" input is considered to produce "tainted" output (except "safe encoders", see point 4 below), and the taint analysis follows this flow through the code.
+2. Any code which uses "tainted" input is considered to produce "tainted" output (except "safe encoders", see point 5 below), and the taint analysis follows this flow through the code.
 
 3. Value coming from unknown API (call to external method or read from field) are considered "unknown". It will trigger in most case the same behavior as tainted value except that the priority will be lower (medium instead of high). Vulnerability is likely to be exploitable but we are not 100% sure.
 
