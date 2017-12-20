@@ -1,4 +1,4 @@
-JSP files cannot be directly analyzed by FindBugs. On the other hand, FindBugs can analyzed their compiled form and report their mapping to JSP files.
+JSP files cannot be directly analyzed by FindBugs. On the other hand, FindBugs can analyze their compiled form and report their mapping to JSP files.
 
 ## Maven configuration
 
