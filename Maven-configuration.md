@@ -1,6 +1,6 @@
 ## 1. POM configuration
 
-The first step is to configure the [FindBugs Maven Plugin](http://mojo.codehaus.org/findbugs-maven-plugin/) in your root _pom.xml_.
+The first step is to configure the [SpotBugs Maven Plugin](https://github.com/spotbugs/spotbugs-maven-plugin) in your root _pom.xml_.
 
 **/pom.xml**
 
@@ -10,17 +10,17 @@ The first step is to configure the [FindBugs Maven Plugin](http://mojo.codehaus.
     <plugins>
         
         [...]
-        <!-- FindBugs Static Analysis -->
+        <!-- SpotBugs Static Analysis -->
         <plugin>
-            <groupId>org.codehaus.mojo</groupId>
-            <artifactId>findbugs-maven-plugin</artifactId>
-            <version>3.0.1</version>
+            <groupId>com.github.spotbugs</groupId>
+            <artifactId>spotbugs-maven-plugin</artifactId>
+            <version>3.1.1</version>
             <configuration>
                 <effort>Max</effort>
                 <threshold>Low</threshold>
                 <failOnError>true</failOnError>
-                <includeFilterFile>${session.executionRootDirectory}/findbugs-security-include.xml</includeFilterFile>
-                <excludeFilterFile>${session.executionRootDirectory}/findbugs-security-exclude.xml</excludeFilterFile>
+                <includeFilterFile>${session.executionRootDirectory}/spotbugs-security-include.xml</includeFilterFile>
+                <excludeFilterFile>${session.executionRootDirectory}/spotbugs-security-exclude.xml</excludeFilterFile>
                 <plugins>
                     <plugin>
                         <groupId>com.h3xstream.findsecbugs</groupId>
@@ -38,7 +38,7 @@ The first step is to configure the [FindBugs Maven Plugin](http://mojo.codehaus.
 
 `<plugins>` : Specify "Find Security Bugs" by its artifact id.
 
-**/findbugs-security-include.xml**
+**/spotbugs-security-include.xml**
 
 ```xml
 <FindBugsFilter>
@@ -48,7 +48,7 @@ The first step is to configure the [FindBugs Maven Plugin](http://mojo.codehaus.
 </FindBugsFilter>
 ```
 
-**/findbugs-security-exclude.xml**
+**/spotbugs-security-exclude.xml**
 
 ```xml
 <FindBugsFilter>
