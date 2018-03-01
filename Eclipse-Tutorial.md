@@ -14,7 +14,7 @@ The recommended configuration to use with **Find Security Bugs** is to limit the
 
 ![Configuration FindBugs 1](https://raw.githubusercontent.com/wiki/find-sec-bugs/find-sec-bugs/images/eclipse/05_prefs_category_priority.png)
 
-You can add the [Find Security Bugs plugin](http://search.maven.org/#search|gav|1|g:%22com.h3xstream.findsecbugs%22 AND a:%22findsecbugs-plugin%22) in the section **Plugins and misc. settings**.
+You can add the [Find Security Bugs plugin](http://search.maven.org/#search|gav|1|g:%22com.h3xstream.findsecbugs%22%20AND%20a:%22findsecbugs-plugin%22) in the section **Plugins and misc. settings**.
 
 ![Configuration FindBugs 2](https://raw.githubusercontent.com/wiki/find-sec-bugs/find-sec-bugs/images/eclipse/06_prefs_add_plugin.png)
 
