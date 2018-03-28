@@ -1,4 +1,4 @@
-Don't hesitate to correct grammar mistakes or unclear section.
+Don't hesitate to correct grammar mistakes or unclear sections.
 
 # 1. Installation of FindBugs plugin
 
@@ -10,7 +10,7 @@ Once the installation is complete, you need to restart Eclipse.
 
 # 2. Configuration
 
-The recommended configuration to use with **Find Security Bugs** is to limit the scan to **Security** only bug detectors. Go to Eclipse -> Preferences (Mac) or Window -> Preferences (Windows). Then go to Java -> FindBugs, and make only "Security" is checked on the "Reporting configuration" tab's "Reported (visible) bug categories" list.
+The recommended configuration to use with **Find Security Bugs** is to limit the scan to **Security** only bug detectors. Go to Eclipse -> Preferences (Mac) or Window -> Preferences (Windows). Then go to Java -> FindBugs, and make sure only "Security" is checked on the "Reporting configuration" tab's "Reported (visible) bug categories" list.
 
 ![Configuration FindBugs 1](https://raw.githubusercontent.com/wiki/find-sec-bugs/find-sec-bugs/images/eclipse/05_prefs_category_priority.png)
 
@@ -28,7 +28,7 @@ To launch a new scan you can right-click on the target project and select "Find 
 
 ![Launching FindBugs plugin](https://raw.githubusercontent.com/wiki/find-sec-bugs/find-sec-bugs/images/eclipse/07_scan_fsb.png)
 
-The scan may take from a few seconds and up to several minutes depending on the number of classes in the project.
+The scan may take up to several minutes to complete, depending on the number of classes in the project.
 
 # 4. Review the findings (potential vulnerabilities)
 
