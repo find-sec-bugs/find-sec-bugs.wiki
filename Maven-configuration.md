@@ -79,4 +79,4 @@ A XML report is generated at `target/findbugsXml.xml`. This file format is read 
 ***
 
 ### References:
-[FindBugs Maven Plugin](http://mojo.codehaus.org/findbugs-maven-plugin/) : Reference for the POM configuration and the different goals.
+[FindBugs Maven Plugin](https://gleclaire.github.io/findbugs-maven-plugin/) : Reference for the POM configuration and the different goals.
