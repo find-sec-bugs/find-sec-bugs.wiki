@@ -74,8 +74,7 @@ It is possible to consult the results in multiple ways.
 
 **XML report**
 
-A XML report is generated at `target/findbugsXml.xml`. This file format is read by [Jenkins](Jenkins-integration), for example.
-
+A XML report is generated at `target/findbugsXml.xml`. This file format is read by [Jenkins](../Jenkins-Tutorial), for example.
 ***
 
 ### References:
