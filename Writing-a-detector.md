@@ -9,7 +9,7 @@
 FindSecurityBugs is project that support mostly Test Driven Development. Their are few reason why testing is crucial to the project.
  - First, you don't want to reload the plugin in an IDE or an external tool each time you need to test your rules. You can run quickly FindSecurityBugs against specific samples.
  - Second, the number of code variation is infinite. When rules or utility classes are modified, we need to make sure that nothing was broken.
- - Third, test samples are importants because it's easy to write a rule that seems to find the right signature but doesn't.
+ - Third, test samples are importants because it's easy to write a rule that seems to find the right signature but doesn't. (Blacebo code)
 
 ## 1. Creating vulnerable samples
 
