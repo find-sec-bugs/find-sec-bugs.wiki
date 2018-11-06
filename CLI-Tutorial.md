@@ -1,6 +1,6 @@
 ## Download
 
-Get from the [latest release](https://github.com/find-sec-bugs/find-sec-bugs/releases/download/version-1.4.6/findsecbugs-cli-1.4.6.zip) the package including the tool.
+Get from the [latest release](https://github.com/find-sec-bugs/find-sec-bugs/releases/) the package including the tool.
 
 The content should look like this:
 ```
