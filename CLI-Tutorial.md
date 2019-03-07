@@ -41,6 +41,28 @@ Pass 2: Analyzing classes (349 / 349) - 100% complete
 Done with analysis
 ```
 
+# Scanning multiple jars
+
+On linux:
+```
+> find /some/application/ -name *.jar > libs.txt
+> cat libs.txt | findsecbugs.sh -xargs -progress -html -output report.htm
+ 
+Scanning archives (156 / 156)
+2 analysis passes to perform
+Pass 1: Analyzing classes (16922 / 48118) - 35% complete
+```
+On Windows:
+```
+> dir "C:/Some/Application/" /s /b  | findstr \.jar$ > libs.txt
+> cat libs.txt | findsecbugs.bat -xargs -progress -html -output report.htm
+ 
+Scanning archives (156 / 156)
+2 analysis passes to perform
+Pass 1: Analyzing classes (16922 / 48118) - 35% complete
+```
+
+
 # Additional arguments
 
 To see the available option use the argument `-help`.
