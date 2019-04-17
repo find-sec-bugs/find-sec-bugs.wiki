@@ -59,7 +59,7 @@ The first step is to configure the [SpotBugs Maven Plugin](https://github.com/sp
 
 ```
 mvn compile
-mvn findbugs:findbugs
+mvn spotbugs:spotbugs
 ```
 
 Keep in mind the goal `findbugs:findbugs` requires the compiled code to be present in _/target/classes_. (Make sure your jsp are pre-compiled for example)
@@ -70,7 +70,7 @@ It is possible to consult the results in multiple ways.
 
 **Official GUI**
 
-    mvn findbugs:gui
+    mvn spotbugs:gui
 
 **XML report**
 
