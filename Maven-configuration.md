@@ -62,7 +62,7 @@ mvn compile
 mvn spotbugs:spotbugs
 ```
 
-Keep in mind the goal `findbugs:findbugs` requires the compiled code to be present in _/target/classes_. (Make sure your jsp are pre-compiled for example)
+Keep in mind the goal `spotbugs:spotbugs` requires the compiled code to be present in _/target/classes_. (Make sure your jsp are pre-compiled for example)
 
 ## 3. Analyzing the result
 
