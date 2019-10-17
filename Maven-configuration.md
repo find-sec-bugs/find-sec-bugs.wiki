@@ -25,7 +25,7 @@ The first step is to configure the [SpotBugs Maven Plugin](https://github.com/sp
                     <plugin>
                         <groupId>com.h3xstream.findsecbugs</groupId>
                         <artifactId>findsecbugs-plugin</artifactId>
-                        <version>1.9.0</version> <!-- Auto-update to the latest stable -->
+                        <version>1.9.0</version>
                     </plugin>
                 </plugins>
             </configuration>
