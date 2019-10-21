@@ -45,7 +45,7 @@ Done with analysis
 
 On linux:
 ```
-> find /some/application/ -name *.jar > libs.txt
+> find /some/application/ -name \*.jar > libs.txt
 > cat libs.txt | findsecbugs.sh -xargs -progress -html -output report.htm
  
 Scanning archives (156 / 156)
