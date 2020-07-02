@@ -14,7 +14,7 @@ The first step is to configure the [SpotBugs Maven Plugin](https://github.com/sp
         <plugin>
             <groupId>com.github.spotbugs</groupId>
             <artifactId>spotbugs-maven-plugin</artifactId>
-            <version>3.1.12</version>
+            <version>4.0.4</version>
             <configuration>
                 <effort>Max</effort>
                 <threshold>Low</threshold>
