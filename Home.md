@@ -27,6 +27,14 @@ _Scanning once is good. Scanning daily is better._
 
 _Contributing to FindSecurityBugs_
 
+## Conventions
+
+ + We use **white spaces** (four per indentation)
+ + FSB use [Oracle Naming Conventions](https://www.oracle.com/java/technologies/javase/codeconventions-namingconventions.html)
+ + We have **test cases** for every detectors. This allow us be confident that all components are stable moving forward.
+
+## Guides
+
  + [[Project Structure]]
  + [[Compiling]]
  + Advanced topics
