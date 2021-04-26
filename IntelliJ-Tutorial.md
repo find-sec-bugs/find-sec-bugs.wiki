@@ -2,7 +2,9 @@
 
 The first requirement is to install the plugin [FindBugs-IDEA](https://plugins.jetbrains.com/plugin/3847?pr=idea).
 
-![Installation](https://raw.githubusercontent.com/wiki/find-sec-bugs/find-sec-bugs/images/intellij/01_browse_repository.png)
+![Installation](https://raw.githubusercontent.com/wiki/find-sec-bugs/find-sec-bugs/images/intellij/new_01_install.gif)
+
+
 
 IntelliJ need to be restarted after the installation.
 
