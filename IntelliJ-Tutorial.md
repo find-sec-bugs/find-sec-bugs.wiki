@@ -1,14 +1,16 @@
 # Installation
 
-The first requirement is to install the plugin [FindBugs-IDEA](https://plugins.jetbrains.com/plugin/3847?pr=idea).
+The first requirement is to install the plugin [SpotBugs](https://plugins.jetbrains.com/plugin/14014-spotbugs).
 
-![Installation](https://raw.githubusercontent.com/wiki/find-sec-bugs/find-sec-bugs/images/intellij/01_browse_repository.png)
+![Installation](https://raw.githubusercontent.com/wiki/find-sec-bugs/find-sec-bugs/images/intellij/new_01_install.gif)
 
-IntelliJ need to be restarted after the installation.
+
+
+IntelliJ needs to be restarted after the installation.
 
 The last step is to activate the security rules by checking the *Find Security Bugs* entry (which comes builtin).
 
-![Security rules](https://raw.githubusercontent.com/wiki/find-sec-bugs/find-sec-bugs/images/intellij/02_add_plugin.png)
+![Security rules](https://raw.githubusercontent.com/wiki/find-sec-bugs/find-sec-bugs/images/intellij/new_02_add_plugin.png)
 
 # Scanning your code
 
