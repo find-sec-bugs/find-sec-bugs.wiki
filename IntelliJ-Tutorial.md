@@ -14,7 +14,9 @@ The last step is to activate the security rules by checking the *Find Security B
 
 # Recommended settings
 
-For most users, the recommended minimum confidence is **Medium**. For security looking for interesting details and informational findings, you can set the minimum confidence to **Low**.
+* For most users, the recommended minimum confidence is **Medium**. For security looking for interesting details and informational findings, you can set the minimum confidence to **Low**.
+* When doing a security code review, you can hide categories that are not related to security.
+* The effort should be set to Maximal
 
 ![IntelliJ settings](https://raw.githubusercontent.com/wiki/find-sec-bugs/find-sec-bugs/images/intellij/new_03_settings.png)
 
