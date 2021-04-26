@@ -12,8 +12,19 @@ The last step is to activate the security rules by checking the *Find Security B
 
 ![Security rules](https://raw.githubusercontent.com/wiki/find-sec-bugs/find-sec-bugs/images/intellij/new_02_add_plugin.png)
 
+# Recommended settings
+
+For most users, the recommended minimum confidence is **Medium**. For security looking for interesting details and informational findings, you can set the minimum confidence to **Low**.
+
+![IntelliJ settings](https://raw.githubusercontent.com/wiki/find-sec-bugs/find-sec-bugs/images/intellij/new_03_settings.png)
+
 # Scanning your code
 
-Right-click on the project you are targeting : **FindBugs** > **Scan Analyze Project Files**
+Right-click on the project you are targeting : **SpotBugs** > **Analyze Project Files**
+
+![Context menu Find Security Bugs](https://raw.githubusercontent.com/wiki/find-sec-bugs/find-sec-bugs/images/intellij/new_04_context_menu.png)
+
+
+
 
 That was easy ! :smiley: 
