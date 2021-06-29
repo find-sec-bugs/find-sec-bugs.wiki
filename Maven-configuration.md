@@ -17,7 +17,7 @@ The first step is to configure the [SpotBugs Maven Plugin](https://github.com/sp
             <version>4.0.4</version>
             <configuration>
                 <effort>Max</effort>
-                <threshold>Low</threshold>
+                <threshold>medium</threshold>
                 <failOnError>true</failOnError>
                 <includeFilterFile>${session.executionRootDirectory}/spotbugs-security-include.xml</includeFilterFile>
                 <excludeFilterFile>${session.executionRootDirectory}/spotbugs-security-exclude.xml</excludeFilterFile>
