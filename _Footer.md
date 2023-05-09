@@ -1,1 +1,1 @@
-Find Security Bugs : [Website](https://find-sec-bugs.github.io/) | [OWASP Page](https://owasp.org/www-project-find-security-bugs/)
+Find Security Bugs : [Website](https://find-sec-bugs.github.iod/) | [OWASP Page](https://owasp.org/www-project-find-security-bugs/)
